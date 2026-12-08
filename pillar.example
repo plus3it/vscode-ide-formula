@@ -64,7 +64,7 @@ vscode-ide:
     # WINDOWS WINREPO PACKAGE DIRECTIVES
     #   Explicit URL to download the VSCode installer. If left empty/omitted,
     #   winrepo queries the VSCode update API for latest. Use this if
-    #   installation of a specific version is desired or the intaller-files are
+    #   installation of a specific version is desired or the installer-files are
     #   self-hosted
     download_uri: 'https://update.code.visualstudio.com/1.92.2/win32-x64/stable'
 
