@@ -2,11 +2,12 @@
 vscode-ide:
   lookup:
     config:
-      /etc/vscode-ide.conf:
-        extensions.autoCheckUpdates: true
-        extensions.autoUpdate: true
-        telemetry.telemetryLevel: "on"
-        update.mode: "none"
+      files:
+        /etc/vscode-ide.conf:
+          extensions.autoCheckUpdates: true
+          extensions.autoUpdate: true
+          telemetry.telemetryLevel: "on"
+          update.mode: "none"
     pkg:
       repo:
         baseurl: https://packages.microsoft.com/yumrepos/vscode
