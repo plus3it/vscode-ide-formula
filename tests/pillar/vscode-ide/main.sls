@@ -1,6 +1,6 @@
+{%- if grains.os_family == "RedHat" %}
 vscode-ide:
   lookup:
-    {%- if grains.os_family == "RedHat" %}
     config:
       /etc/vscode-ide.conf:
         extensions.autoCheckUpdates: true
@@ -15,5 +15,4 @@ vscode-ide:
         gpgkey: https://packages.microsoft.com/keys/microsoft.asc
         name: vscode-public
         summary: (Public) Visual Studio Code
-    {%- elif grains.os_family == "Windows" %}
-    {%- endif %}
+{%- endif %}
