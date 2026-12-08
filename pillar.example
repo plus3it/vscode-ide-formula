@@ -6,9 +6,6 @@
 vscode-ide:
   # ============================================================================
   # SYSTEM-WIDE CONFIGURATION DIRECTIVES (config)
-  #
-  #   Dictionary mapping absolute file paths to nested setting objects.  These
-  #   dictionaries are serialized to JSON on target systems using `file.serialize`.
   # ============================================================================
   config:
     # WINDOWS-SPECIFIC PARAMETERS

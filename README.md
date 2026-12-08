@@ -20,7 +20,7 @@ Executes the `package` and `config` states to install and configure the VSCode I
 
 ### vscode-ide.clean
 
-Executes the `package` and `config` states' `clean` actions to fully uninstall the VSCode IDE and remove previously-installed browser policy-configs (and, on Windows, associated registry entries)
+Executes the `package` and `config` states' `clean` actions to fully uninstall the VSCode IDE and remove its configuration files, package, and package repository (on Windows, the winrepo definition file and the desktop shortcut).
 
 ### vscode-ide.package
 
@@ -36,7 +36,7 @@ Executes _just_ the `config` state to install/configure the VSCode IDE client-co
 
 ### vscode-ide.config.clean
 
-Executes _just_ the `config` state to uninstall the VSCode IDE client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
+Executes _just_ the `config.clean` state to remove the VSCode IDE client-configuration (etc.) files and, on Windows, the public desktop shortcut.
 
 ## Testing
 
@@ -170,7 +170,7 @@ Microsoft YUM repositories.
 
 Should work with self-hosted installer-files and for arbitrary
 version-specifications. However, it was only specifically tested on Windows
-Server 2022 using the official, Microsoft-hosted installers and only requested
+Server 2022 and 2025 using the official, Microsoft-hosted installers and only requested
 the "latest" version. As such, download-sources were identified using dynamic
 queries of the VSCode Update API to build local winrepo package definitions and
 installs machine-wide to `C:\Program Files`.
