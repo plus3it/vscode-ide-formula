@@ -4,15 +4,16 @@
 values:
   config:
     desktop_shortcut: false
-    'C:\ProgramData\vscode-ide.conf':
-      extensions.autoCheckUpdates: false
-      extensions.autoUpdate: false
-      telemetry.telemetryLevel: "off"
-      update.mode: "none"
-    'C:\ProgramData\VSCode\settings.json':
-      editor.formatOnSave: true
-      files.trimTrailingWhitespace: true
-      workbench.colorTheme: "Default Dark Modern"
+    files:
+      'C:\ProgramData\vscode-ide.conf':
+        extensions.autoCheckUpdates: false
+        extensions.autoUpdate: false
+        telemetry.telemetryLevel: "off"
+        update.mode: "none"
+      'C:\ProgramData\VSCode\settings.json':
+        editor.formatOnSave: true
+        files.trimTrailingWhitespace: true
+        workbench.colorTheme: "Default Dark Modern"
   pkg:
     download_uri: ''
     full_name: 'Microsoft Visual Studio Code'

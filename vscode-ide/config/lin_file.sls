@@ -7,7 +7,7 @@
 include:
   - {{ sls_package_install }}
 
-{%- for conf_path, conf_content in vscode_ide.config.items() %}
+{%- for conf_path, conf_content in vscode_ide.config.files.items() %}
 
 Manage Visual Studio Code Configuration File {{ conf_path }}:
   file.serialize:

@@ -36,8 +36,7 @@ Manage Desktop Launcher Shortcut:
 
 {%- endif %}
 
-{%- for conf_path, conf_content in vscode_ide.config.items() %}
-{%- if conf_content is mapping %}
+{%- for conf_path, conf_content in vscode_ide.config.files.items() %}
 
 Manage Visual Studio Code Configuration File {{ conf_path }}:
   file.serialize:
@@ -47,5 +46,4 @@ Manage Visual Studio Code Configuration File {{ conf_path }}:
     - require:
       - sls: {{ sls_package_install }}
     - serializer: json
-{%- endif %}
 {%- endfor %}

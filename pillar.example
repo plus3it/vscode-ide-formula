@@ -6,9 +6,6 @@
 vscode-ide:
   # ============================================================================
   # SYSTEM-WIDE CONFIGURATION DIRECTIVES (config)
-  #
-  #   Dictionary mapping absolute file paths to nested setting objects.  These
-  #   dictionaries are serialized to JSON on target systems using `file.serialize`.
   # ============================================================================
   config:
     # WINDOWS-SPECIFIC PARAMETERS
@@ -16,33 +13,33 @@ vscode-ide:
     #   Windows default: false
     desktop_shortcut: true
 
-    # SYSTEM-WIDE FILE SERIALIZATION DIRECTIVES
-    #   Dictionaries mapping absolute file paths to nested setting objects.
-    #   These dictionaries are serialized to JSON on target systems using
-    #   `file.serialize`.
-    # ----------------------------------
-    # Linux Example Configuration Files:
-    /etc/vscode-ide.conf:
-      extensions.autoCheckUpdates: false
-      extensions.autoUpdate: false
-      telemetry.telemetryLevel: "off"
-      update.mode: "none"
-    /etc/vscode/settings.json:
-      editor.formatOnSave: true
-      files.trimTrailingWhitespace: true
-      workbench.colorTheme: "Default Dark Modern"
+    # SYSTEM-WIDE FILE SERIALIZATION DIRECTIVES (files)
+    #   Maps absolute file paths to nested setting objects. Each setting
+    #   object is serialized to JSON at its path using `file.serialize`.
+    files:
+      # ----------------------------------
+      # Linux Example Configuration Files:
+      /etc/vscode-ide.conf:
+        extensions.autoCheckUpdates: false
+        extensions.autoUpdate: false
+        telemetry.telemetryLevel: "off"
+        update.mode: "none"
+      /etc/vscode/settings.json:
+        editor.formatOnSave: true
+        files.trimTrailingWhitespace: true
+        workbench.colorTheme: "Default Dark Modern"
 
-    # ------------------------------------
-    # Windows Example Configuration Files:
-    'C:\ProgramData\vscode-ide.conf':
-      extensions.autoCheckUpdates: false
-      extensions.autoUpdate: false
-      telemetry.telemetryLevel: "off"
-      update.mode: "none"
-    'C:\ProgramData\VSCode\settings.json':
-      editor.formatOnSave: true
-      files.trimTrailingWhitespace: true
-      workbench.colorTheme: "Default Dark Modern"
+      # ------------------------------------
+      # Windows Example Configuration Files:
+      'C:\ProgramData\vscode-ide.conf':
+        extensions.autoCheckUpdates: false
+        extensions.autoUpdate: false
+        telemetry.telemetryLevel: "off"
+        update.mode: "none"
+      'C:\ProgramData\VSCode\settings.json':
+        editor.formatOnSave: true
+        files.trimTrailingWhitespace: true
+        workbench.colorTheme: "Default Dark Modern"
 
   # ============================================================================
   # PACKAGING & REPOSITORY DIRECTIVES (pkg)
@@ -64,7 +61,7 @@ vscode-ide:
     # WINDOWS WINREPO PACKAGE DIRECTIVES
     #   Explicit URL to download the VSCode installer. If left empty/omitted,
     #   winrepo queries the VSCode update API for latest. Use this if
-    #   installation of a specific version is desired or the intaller-files are
+    #   installation of a specific version is desired or the installer-files are
     #   self-hosted
     download_uri: 'https://update.code.visualstudio.com/1.92.2/win32-x64/stable'
 
